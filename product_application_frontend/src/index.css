@@ -1,0 +1,15 @@
+:root{
+  color-scheme: light;
+}
+
+body{
+  min-height: 100vh;
+}
+
+a{
+  text-decoration: none;
+}
+
+#root{
+  min-height: 100vh;
+}
